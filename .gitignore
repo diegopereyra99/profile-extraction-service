@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+pip-wheel-metadata/
+*.egg-info/
+*.egg
+.mypy_cache/
+.ruff_cache/
+
+# OS / Editors
+.DS_Store
+.vscode/
+.idea/
+
+# Build / tooling
+dist/
+build/
+
+# Environment files
+.env
+.env.*
